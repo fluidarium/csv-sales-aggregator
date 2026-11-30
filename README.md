@@ -39,10 +39,10 @@ CSV集計ツール/
 2. ターミナルやVS Codeから `src/csv_merge.py` を実行します。
 3. `output` フォルダに結合済みCSV（`merged_sales.csv`）とExcelレポート（`sales_report.xlsx`）が生成されます。
 
-## 出力イメージ
 ### 月別売上シート
+
 ![月別売上シート](images/monthly_sales.png)
-![](images/monthly_sales.png)
 
 ### 商品別売上シート
+
 ![商品別売上シート](images/product_sales.png)
