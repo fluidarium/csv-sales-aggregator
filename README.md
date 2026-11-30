@@ -42,6 +42,7 @@ CSV集計ツール/
 ## 出力イメージ
 ### 月別売上シート
 ![月別売上シート](images/monthly_sales.png)
+![](images/monthly_sales.png)
 
 ### 商品別売上シート
 ![商品別売上シート](images/product_sales.png)
