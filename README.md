@@ -28,7 +28,8 @@ CSV集計ツール/
 ├── src/
 │   └── csv_merge.py  # 集計処理を行うPythonスクリプト
 └── README.md         # 本説明ドキュメント
-```                   #textを閉じる
+```                   
+<!-- #testを閉じる -->
 
 ## 開発環境・使用ライブラリ
 - **OS**：Windows
